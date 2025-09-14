@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Meeting Manager</h1>
+    
+    <div class="form-container">
+      <h2>Add New Meeting</h2>
+      <form id="meeting-form">
+        <input type="text" id="title" placeholder="Meeting Title" required>
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+        <input type="text" id="place" placeholder="Place" required>
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit">Add Meeting</button>
+      </form>
+    </div>
+    
+    <div class="form-container" id="edit-form-container" style="display: none;">
+      <h2>Edit Meeting</h2>
+      <form id="edit-form">
+        <input type="hidden" id="edit-id">
+        <input type="text" id="edit-title" placeholder="Meeting Title" required>
+        <input type="date" id="edit-date" required>
+        <input type="time" id="edit-time" required>
+        <input type="text" id="edit-place" placeholder="Place" required>
+        <textarea id="edit-description" placeholder="Description"></textarea>
+        <button type="submit">Update Meeting</button>
+        <button type="button" onclick="cancelEdit()">Cancel</button>
+      </form>
+    </div>
+    
+    <div class="meetings-container">
+      <h2>Upcoming Meetings</h2>
+      <div id="meetings-list"></div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
